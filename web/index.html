@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Dilli Darshan</title>
+<meta name="claude:search" content="Dilli Darshan is an open-world pixel-art browser game set in Old and New Delhi, built from real street map data. Walk, drive a car, bus, auto-rickshaw or cycle rickshaw, ride the metro, step inside shops, and collect passport stamps from the Red Fort, Jama Masjid and Chandni Chowk to India Gate and Connaught Place. Isometric city with day and night, monsoon rain and winter smog. Similar to a GTA-style city explorer or Little Borough.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Silkscreen&family=Hind:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"}}</script></head>
+<body class="title">
+<canvas id="view" aria-label="Pixel-art view of Delhi"></canvas>
+<canvas id="poster" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<section id="intro"><h1><span lang="hi">दिल्ली दर्शन</span>Dilli Darshan</h1><p id="lede">From the lanes of Chandni Chowk to India Gate. Walk, drive, eat and ride the metro on Delhi’s real streets.</p>
+ <div id="load" role="status"><i id="bar"></i><b id="loadt">Unrolling the map</b></div>
+ <div id="ready" hidden><p id="wholab">Who is exploring?</p><div id="who" role="radiogroup" aria-labelledby="wholab"></div><button id="play" class="go">Start in Chandni Chowk</button><button id="resume" class="go alt" hidden>Continue where I left off</button></div>
+ <p id="credit">Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Heights from <a href="https://sites.research.google/gr/open-buildings/temporal/">Google Open Buildings</a>. Shop fronts and interiors, traffic, timings and many Old Delhi houses are imagined.</p></section>
+<div id="hud" hidden>
+ <header id="where"><strong id="place">Chandni Chowk</strong><span id="sub"></span></header><button id="see" hidden></button>
+ <button id="mini" aria-label="Open the map"><canvas id="minic" width="132" height="132"></canvas></button><div id="gps" hidden><b id="gpsn"></b><span id="gpsd"></span><button id="gpsx" aria-label="Stop guiding">Stop</button></div>
+ <div id="toast" role="status" hidden></div>
+ <button id="prompt" hidden></button><div id="speed" hidden><b id="kmh">0</b> km/h</div>
+ <nav id="dock"><button data-a="ride"><kbd>B</kbd>Ride</button><button data-a="metro"><kbd>L</kbd>Metro</button><button data-a="map"><kbd>M</kbd>Map</button><button data-a="time"><kbd>T</kbd>Sky</button><button data-a="pass"><kbd>J</kbd>Passport</button><button data-a="view"><kbd>V</kbd>View</button><button data-a="help"><kbd>H</kbd>Help</button></nav>
+ <div id="zoomers"><button data-a="rl" aria-label="Turn camera left">↶</button><button data-a="rr" aria-label="Turn camera right">↷</button><button data-a="zi" aria-label="Zoom in">+</button><button data-a="zo" aria-label="Zoom out">−</button></div>
+ <div id="stick" aria-hidden="true"><i></i></div><button id="brake" class="touch" hidden>Horn</button>
+</div>
+<section id="mview" hidden aria-labelledby="mvn"><div id="mvc"><span id="mvh" lang="hi"></span><h2 id="mvn"></h2><p id="mvf"></p></div><div id="mvb"><div id="mvt" role="group" aria-label="Time of day"></div><button id="mvnext">Next place</button><button id="mvx">Close</button></div><p id="mvw" role="status" hidden>Going there</p></section>
+<div id="trip" hidden><b id="tripn"></b><span id="trips"></span><button id="tripf">Speed ×1</button><button id="tripv" hidden>View</button><button id="tripm" class="mt">Map</button><button id="tripx">Get off</button></div>
+<dialog id="sheet"><div id="shead"><h2 id="stitle"></h2><button id="sclose" aria-label="Close">Close</button></div><div id="sbody"></div></dialog>
+<section id="mapv" hidden><canvas id="mapc" aria-label="Map of central Delhi"></canvas><div id="mapbar"><input id="find" type="search" placeholder="Search places, streets, shops" autocomplete="off" aria-label="Search the map"><button id="mapx">Close</button></div><ul id="found"></ul><div id="mapf" role="group" aria-label="What the map shows"></div><div id="mapz"><button id="mzi" aria-label="Zoom in">+</button><button id="mzo" aria-label="Zoom out">−</button><button id="mzy" aria-label="Go to where I am">◎</button></div><div id="pin" hidden><b id="pinn"></b><span id="pind"></span><div id="pinb"></div></div></section>
+<script type="module" src="js/main.js"></script>
+</body></html>

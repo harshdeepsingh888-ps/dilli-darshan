@@ -1,0 +1,12 @@
+{
+  "name": "dilli-darshan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An open-world pixel-art Delhi in the browser",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "node tools/make-site.mjs"
+  }
+}
