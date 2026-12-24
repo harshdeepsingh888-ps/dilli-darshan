@@ -2,7 +2,13 @@
 
 An open-world, pixel-art Delhi that runs in the browser. Walk the lanes of Chandni Chowk, drive a car or an auto-rickshaw, ride the metro, eat in a langar hall, and collect passport stamps from the Red Fort to India Gate.
 
+**Play it: https://dilli-darshan.pages.dev**
+
 ![Start screen: Jama Masjid at sunset, a tea stall and an auto-rickshaw](tools/preview.png)
+
+| Chandni Chowk, street view | India Gate at night |
+| --- | --- |
+| ![Chandni Chowk under drifting clouds](tools/street.jpg) | ![India Gate under a starry sky](tools/india-gate.jpg) |
 
 ## What is in it
 
@@ -11,7 +17,11 @@ An open-world, pixel-art Delhi that runs in the browser. Walk the lanes of Chand
 - 21 metro stations with tickets, gates, platforms and trains you ride in
 - Shops you can enter and bargain in, and three langar halls
 - Day and night, monsoon rain and winter smog
+- A moving sky: drifting clouds and their shadows, sun, moon and twinkling stars
+- Pigeons over the squares, gliding kites (cheel) and paper kites over the old city
 - A searchable city map with directions
+
+It is a single-player game: everyone who opens the link gets their own Delhi. Works on a computer or a phone browser.
 
 ## Run it
 
